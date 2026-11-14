@@ -84,7 +84,7 @@ do {
 console.log(pAequor);
 
 // TODO (optional):
-<!--
+/*
 1. Create a .complementStrand() method to the factory function’s object that returns the complementary DNA strand. The rules are that 'A's match with 'T's and vice versa. Also, 'C's match with 'G's and vice versa. (Check the hint for more details)
 2. Use the .compareDNA() to find the two most related instances of pAequor.
--->
+*/
